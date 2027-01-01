@@ -1,6 +1,6 @@
 {
-  "mt76KVer": "7.3",
-  "mt76Hash": "sha256-ca8CMAWKe1yzkQIn8sasUQxMLqdtfvC+wBFtX3819Zk=",
+  "mt76KVer": "7.4",
+  "mt76Hash": "sha256-rtoKXWwzS0pGB7WWTVugHdR+Jg78olI8S15EK4oiJdA=",
   "wifiPatches": [
     "mt7927-wifi-01-add-missing-he-ap-phy-capabilities.patch",
     "mt7927-wifi-02-add-starecmuru-tlv-for-ap-mode.patch",
@@ -10,7 +10,8 @@
     "mt7927-wifi-compat-eml-cap-macros-for-pre-7.2-kernels.patch",
     "mt7927-wifi-compat-kzalloc_flex-for-pre-7.0-kernels.patch",
     "mt7927-wifi-compat-nan-for-pre-7.1-kernels.patch",
-    "mt7927-wifi-compat-regd-obj-aql-for-pre-7.2-kernels.patch"
+    "mt7927-wifi-compat-regd-obj-aql-for-pre-7.2-kernels.patch",
+    "mt7927-wifi-compat-rx-link-sta-for-pre-7.4-kernels.patch"
   ],
   "btPatches": [
     "mt6639-bt-01-add-hp-elitemini-e156-id.patch",
@@ -18,7 +19,6 @@
     "mt6639-bt-compat-for-pre-7.0-kernels.patch",
     "mt6639-bt-compat-for-pre-7.3-kernels.patch",
     "mt6639-bt-compat-linux-6.8.patch",
-    "mt6639-bt-compat-payload-bounds.patch",
     "mt6639-bt-compat-usb-pm.patch",
     "mt6639-bt-compat-wmt-pm.patch",
     "mt6639-bt-compat-zz-diagnostics.patch",
